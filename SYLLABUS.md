@@ -20,6 +20,20 @@ You're not starting from zero. You already know how to be careful with brackets,
 
 ---
 
+## Modules at a glance
+
+| Module | Lessons | Topic |
+|---|---|---|
+| 00 | 5 install guides | Setup the macOS toolchain |
+| 01 | 3 notebooks + exercises | Foundations: variables, control flow, functions |
+| 02 | 3 notebooks + exercises | Data basics: lists/dicts, CSVs, cleaning |
+| 03 | 3 notebooks + exercises | Pandas: DataFrames, groupby, merge |
+| 04 | 3 notebooks + exercises | Visualisation: matplotlib, seaborn, publication figures |
+| 06 | 2 notebooks + exercises | Statistics: t-tests, correlation, regression |
+| 05 | 3 mini-projects | End-to-end analyses you carry to completion |
+
+---
+
 ## Week-by-week
 
 ### Week 1 — Setup & first program
@@ -33,7 +47,7 @@ Install the toolchain. Run your first Python program. Understand variables, type
 *Outcome:* You can write a loop that classifies a list of personality scores.
 
 ### Week 3 — Functions
-**Module 01 lesson 3**
+**Module 01 lesson 3 + Module 01 exercises**
 Defining functions. Parameters. Return values. Why functions exist.
 *Outcome:* You can write a function that scores a 10-item Likert questionnaire.
 
@@ -48,7 +62,7 @@ Files, CSVs, pandas's `read_csv`. The first `DataFrame`.
 *Outcome:* You load `big-five-sample.csv` and inspect it.
 
 ### Week 6 — Cleaning data
-**Module 02 lesson 3**
+**Module 02 lesson 3 + Module 02 exercises**
 Missing values. Wrong dtypes. Duplicates. Reverse-coded items.
 *Outcome:* You produce a clean version of a messy dataset.
 
@@ -58,28 +72,28 @@ Selection, filtering, creating columns.
 *Outcome:* You compute Big Five trait scores from raw item responses.
 
 ### Week 8 — Group-by and aggregation
-**Module 03 lesson 2** *(stub — to be written)*
-`groupby`, `agg`, pivot tables.
-*Outcome:* You compare trait means across demographic groups.
+**Module 03 lesson 2**
+`groupby`, `agg`, named aggregations.
+*Outcome:* You compute the Stroop effect for every participant in three lines.
 
 ### Week 9 — Joining datasets
-**Module 03 lesson 3** *(stub)*
-Merging on keys, handling mismatches.
-*Outcome:* You combine a personality dataset with a reaction-time dataset.
+**Module 03 lesson 3 + Module 03 exercises**
+Merging on keys, inner/outer/left, mismatched-key gotchas.
+*Outcome:* You combine the personality and reaction-time datasets.
 
 ### Week 10 — Visualisation
-**Module 04** *(stub)*
-matplotlib basics, then seaborn for statistical charts.
-*Outcome:* A clean correlation heatmap and a faceted distribution plot.
+**Module 04 (all 3 lessons) + exercises**
+matplotlib basics → seaborn statistical plots → publication figures.
+*Outcome:* A multi-panel "Figure 1" worth showing someone.
 
-### Week 11 — Stats with scipy
-*(future)*
-t-tests, correlations, simple regression.
-*Outcome:* You report a Pearson r with confidence interval.
+### Week 11 — Statistics
+**Module 06 (both lessons) + exercises**
+Descriptives, paired/independent t-tests, Cohen's d, correlation, simple regression. Effect-size + CI + p as the standard reporting format.
+*Outcome:* You can report a paired t-test in proper journal style and explain why p < .05 alone isn't enough.
 
 ### Week 12 — Mini project
-**Module 05**
-Pick a question. Load data. Clean. Analyse. Visualise. Write a one-page notebook.
+**Module 05** (pick one)
+Open question. Open data (or use ours). Apply everything you've learned end-to-end.
 *Outcome:* A reproducible analysis you could show off.
 
 ---

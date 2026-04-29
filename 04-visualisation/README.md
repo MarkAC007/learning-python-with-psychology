@@ -1,30 +1,34 @@
 # Module 04 — Visualisation
 
-**Status: coming soon.**
+**Time: ~3 hours total.**
 
-This module will cover:
+A chart is a hypothesis you can see. By the end of this module, you'll be making clear, honest, publication-ready figures — not the colourful mess most people churn out.
 
-- **matplotlib** — the foundational plotting library. A bit verbose, but everything else builds on it.
-- **seaborn** — high-level statistical plots: distributions, correlations, faceted comparisons.
-- Producing **publication-quality** figures (titles, axis labels, sensible colours).
+## Lessons
 
-## Sneak peek of what you'll build
+1. [`01-matplotlib-basics.ipynb`](01-matplotlib-basics.ipynb) — Figures, axes, lines, scatters, histograms
+2. [`02-seaborn-statistical.ipynb`](02-seaborn-statistical.ipynb) — Distributions, violins, heatmaps for psychology data
+3. [`03-publication-figures.ipynb`](03-publication-figures.ipynb) — Multi-panel figures, styling, what makes a chart honest
 
-- A correlation **heatmap** of Big Five traits
-- A **violin plot** comparing reaction times across `congruent` vs `incongruent` conditions
-- A **scatter** of trait Openness against age, with a regression line
-- A **multi-panel** figure showing all five trait distributions side by side
+## Before you start
 
-For now, you can experiment with the basics:
+You need pandas fluency from Modules 02 and 03 — every plot starts with a clean DataFrame. If you're shaky on `groupby` or `merge`, redo those lessons first.
 
-```python
-import seaborn as sns
-import matplotlib.pyplot as plt
-import pandas as pd
+## Definition of Done
 
-df = pd.read_csv(\"../data/reaction-time.csv\")
-sns.violinplot(data=df, x=\"condition\", y=\"rt_ms\")
-plt.show()
-```
+- [ ] You can produce a labelled scatter, line, histogram, and bar chart from memory
+- [ ] You can build a violin plot comparing two groups
+- [ ] You can build a correlation heatmap
+- [ ] You know the difference between `plt.plot()` and `ax.plot()` and can explain why the second is better
+- [ ] You can produce a 2x2 multi-panel figure
+- [ ] You can list 3 things that make a chart misleading and how to avoid them
 
-If you can run that, you're already further than most people.
+## Exercises
+
+[`exercises.md`](exercises.md) — solutions in [`../solutions/04-visualisation.md`](../solutions/04-visualisation.md).
+
+## A guiding principle
+
+> A good chart removes work from the reader. A bad chart adds work.
+
+If your reader has to squint, decode a colour legend, or do mental arithmetic to compare two bars, you've made a bad chart. We'll come back to this in lesson 3.
