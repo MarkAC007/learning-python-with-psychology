@@ -1,27 +1,43 @@
 # Module 05 — Mini Projects
 
-**Status: coming soon.**
+**Time: open-ended.** Pick one project. Aim for ~6–10 hours of focused work over a week or two.
 
-By the time you reach this module, you've done all the lessons. Now it's time to combine the skills on a real-shaped problem.
+This is where it stops being a course and starts being *you doing data analysis*. By now you have all the tools — variables, control flow, pandas, plots, statistics. The mini-projects exist to put them together into something coherent.
 
-Each mini-project will have:
-- A **research question** ("does Conscientiousness predict reaction-time accuracy?")
-- A pointer to the **dataset(s)** you'll use
-- A **stub notebook** with section headers, but no code — you fill it in
-- A **rubric** for what a good submission looks like
+## Choose one
 
-## Project ideas (you'll choose one or two)
+| File | Project | Difficulty |
+|---|---|---|
+| [`01-big-five-demographics.ipynb`](01-big-five-demographics.ipynb) | Are there age or gender differences in personality? | Beginner |
+| [`02-stroop-effect.ipynb`](02-stroop-effect.ipynb) | Compute and write up the Stroop effect properly | Intermediate |
+| [`03-bring-your-own.md`](03-bring-your-own.md) | Pick your own dataset (online personality test, public dataset, friends-and-family survey) | Open |
 
-1. **Big Five × demographics** — Are there age or gender differences in trait scores in our sample? Visualise and discuss.
-2. **Stroop task analysis** — Compute the Stroop effect (mean RT difference between congruent and incongruent trials). Does it differ across participants?
-3. **Bring your own** — If you've taken a personality test online recently, export your results and analyse them like a researcher would.
+Each notebook is **structured but mostly empty** — section headers and prompts, no code. You fill it in.
 
-## What "good" looks like
+## How to work through one
 
-- A clean notebook that runs top-to-bottom without errors
-- Each section is labelled with markdown
-- Plots have titles, axis labels, and units
-- A short **interpretation** in markdown at the end (not just numbers — what do they *mean*?)
-- An honest **limitations** paragraph (sample size, confounds, what you'd do next)
+1. **Read the whole stub first.** Understand what's being asked before writing any code.
+2. **Write a hypothesis** in the markdown cell at the top, before you look at the data. Forecasting forces honesty later.
+3. **Run the analysis.** Use everything you've learned. Comment your code.
+4. **Visualise.** At least one publication-style figure.
+5. **Interpret.** Write a 1-paragraph "what we found" + a 1-paragraph "limitations" at the end.
+6. **Show someone.** A friend, Mark, anyone. If they don't follow your story, the story isn't there yet.
 
-That last one is what separates a *psychology graduate doing data analysis* from a coder running pandas.
+## Rubric — what "good" looks like
+
+When you think you're done, check yourself against this:
+
+- [ ] Notebook runs **top-to-bottom** without errors, on a fresh kernel
+- [ ] Every section has a markdown header
+- [ ] Each chart has a title, axis labels, and legend (if it needs one)
+- [ ] Statistics are reported with **effect size + CI + p**, not just p
+- [ ] You used at least one `groupby` and at least one `merge` or `pivot`
+- [ ] The conclusion uses **plain English**, not jargon
+- [ ] You wrote a **limitations** paragraph that's honest about what you don't know
+- [ ] You committed your work to git with sensible commit messages
+
+A submission that ticks 7–8 of those is excellent. 5–6 is good.
+
+## A note on imposter syndrome
+
+Your first project will feel ugly. That's normal — every working analyst's first analysis was ugly. Ship it anyway. The second one will be better. The fifth will be genuinely good.

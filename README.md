@@ -23,7 +23,9 @@ By the end of the course you'll be able to:
 - Read raw psychology data from CSV / Excel files into Python.
 - Clean, transform, and reshape it without ever opening a spreadsheet.
 - Compute descriptive statistics (means, SDs, correlations) on real instruments.
-- Produce publication-quality charts.
+- Run paired and independent t-tests and report effect sizes properly.
+- Fit and interpret a simple linear regression.
+- Produce publication-quality multi-panel figures.
 - Write a small reproducible analysis as a Jupyter notebook you could hand to a supervisor.
 
 ---
@@ -35,9 +37,12 @@ By the end of the course you'll be able to:
 | 00 | [Setup](00-setup/) | macOS toolchain — Homebrew, pyenv, Python, VS Code, Jupyter, git |
 | 01 | [Foundations](01-foundations/) | Variables, types, control flow, functions |
 | 02 | [Data Basics](02-data-basics/) | Lists, dicts, reading CSVs, cleaning data |
-| 03 | [Pandas](03-pandas/) | DataFrames, groupby, merge, the workhorse of data work |
-| 04 | [Visualisation](04-visualisation/) | matplotlib + seaborn for psychology charts |
-| 05 | [Mini Projects](05-mini-projects/) | End-to-end analyses on real-shaped data |
+| 03 | [Pandas](03-pandas/) | DataFrames, groupby, merge — the workhorse of data work |
+| 04 | [Visualisation](04-visualisation/) | matplotlib + seaborn for psychology charts and publication figures |
+| 06 | [Statistics](06-statistics/) | t-tests, effect sizes, correlation, simple linear regression with scipy |
+| 05 | [Mini Projects](05-mini-projects/) | End-to-end analyses you carry through to completion |
+
+(Modules are named for their **logical order in the syllabus**, not the directory name. Module 06 follows Module 04 because statistics builds on visualisation.)
 
 ---
 
@@ -47,7 +52,7 @@ Most "learn Python" tutorials use sales figures or iris flowers. Boring, and the
 
 - **Big Five personality** data (IPIP-50 style)
 - **Reaction-time** experimental data (Stroop-like task)
-- **Clinical screening scales** (PHQ-9, GAD-7 structure)
+- **Clinical screening scales** (PHQ-9, GAD-7 structure — appears in exercises)
 
 Every dataset is small, documented, and ethically framed (see [`ETHICS.md`](ETHICS.md)).
 
